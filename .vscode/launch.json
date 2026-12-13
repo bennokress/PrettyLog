@@ -1,0 +1,22 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:PrettyLog}",
+            "name": "Debug PrettyLogDemo",
+            "program": "${workspaceFolder:PrettyLog}/.build/debug/PrettyLogDemo",
+            "preLaunchTask": "swift: Build Debug PrettyLogDemo"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:PrettyLog}",
+            "name": "Release PrettyLogDemo",
+            "program": "${workspaceFolder:PrettyLog}/.build/release/PrettyLogDemo",
+            "preLaunchTask": "swift: Build Release PrettyLogDemo"
+        }
+    ]
+}

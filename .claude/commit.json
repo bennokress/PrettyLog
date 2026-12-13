@@ -1,0 +1,17 @@
+{
+  "docs": [
+    {
+      "path": ".",
+      "scheme": "PrettyLog",
+      "sources": [
+        "Sources"
+      ]
+    }
+  ],
+  "branching": {
+    "work": "feature",
+    "merge": "merge-commit",
+    "pullRequest": "create",
+    "remote": "origin"
+  }
+}
