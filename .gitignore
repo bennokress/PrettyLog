@@ -123,3 +123,6 @@ Temporary Items
 # project sits together on disk. It is a repository of its own, with its own remote,
 # and it never becomes part of this one.
 Wiki/
+
+# Worktrees of Claude Code on this Mac.
+.claude/worktrees/
