@@ -11,7 +11,7 @@
   "branching": {
     "work": "feature",
     "merge": "merge-commit",
-    "pullRequest": "create",
+    "pullRequest": "merge",
     "remote": "origin"
   }
 }
