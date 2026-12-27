@@ -18,8 +18,8 @@ ihn die ADR über ihr Feld `Herkunft`.
 Der Klon liegt unter `Wiki/` im Wurzelverzeichnis, ist über `.gitignore` ausgeschlossen und ist ein
 eigenes Repository mit eigenem Remote. Eine ADR liest man dort als `Wiki/ADR-NNNN.md`; die Regeln
 für Aufbau, Benennung und Verweise stehen in `Wiki/Home.md`, das Verzeichnis in
-`Wiki/ADR-Verzeichnis.md`. Geschrieben wird im Klon, und am selben Tag gepusht, sonst meckert der
-morgendliche repo-sync-Lauf.
+`Wiki/ADR-Verzeichnis.md`. Geschrieben wird im Klon, und am selben Tag gepusht, sonst meldet es der
+Repo-Abgleich.
 
 **Im Code wird eine ADR nur bei ihrer Kennung genannt, nie verlinkt.** Also „ADR 0014" im Klartext,
 ohne Issue-Nummer und ohne URL. Die Nummer ist die dauerhafte Kennung; eine URL auf ein privates
