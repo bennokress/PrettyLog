@@ -69,19 +69,12 @@ selben Tag direkt gepusht.
 
 ## Agent skills
 
-### Issue tracker
-
-Issues, Specs und Wayfinder-Maps liegen als GitHub-Issues in `bennokress/PrettyLog`. Siehe
-`docs/agents/issue-tracker.md`.
-Bevor `/to-spec` oder `/to-tickets` etwas veröffentlicht, prüft
-ein `Requirements Reviewer` den Entwurf, wie dort unter „Review before publishing“ beschrieben.
-
-### Triage labels
-
-Die fünf Standard-Labels von `/triage`, jeder Name gleich seiner Rolle. Siehe
-`docs/agents/triage-labels.md`.
-
-### Domain docs
-
-Single-context: `GLOSSARY.md` im Wurzelverzeichnis, die ADRs im Wiki-Klon unter `Wiki/`. Siehe
-`docs/agents/domain.md`.
+- Bevor du ein Issue oder einen Pull Request anlegst, liest oder änderst, lies
+  `docs/agents/issue-tracker.md`. Issues, Specs und Wayfinder-Maps liegen als GitHub-Issues in
+  `bennokress/PrettyLog`.
+- Bevor `/to-spec` oder `/to-tickets` etwas veröffentlicht, prüft ein `Requirements Reviewer` den
+  Entwurf, wie in `docs/agents/issue-tracker.md` unter „Review before publishing“ beschrieben.
+- Bevor du ein Triage-Label vergibst, lies `docs/agents/triage-labels.md`.
+- Bevor du einen Fachbegriff benennst oder eine ADR liest oder schreibst, lies
+  `docs/agents/domain.md`. Das Glossar ist `GLOSSARY.md` im Wurzelverzeichnis, die ADRs liegen im
+  Wiki-Klon unter `Wiki/`.
